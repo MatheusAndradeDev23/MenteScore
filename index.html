@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MenteScore — painel de indicadores públicos de bem-estar mental juvenil.">
+
+  <title>MenteScore | Indicadores de bem-estar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+
+      <a class="brand" href="#overview" aria-label="MenteScore início">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-name">mente<span>score</span></span>
+      </a>
+
+      <div class="workspace-label">PLATAFORMA</div>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="nav-link active" href="#overview">
+          <span class="nav-icon">▦</span> Visão geral
+        </a>
+
+        <a class="nav-link" href="#indicators">
+          <span class="nav-icon">◫</span> Indicadores
+        </a>
+
+        <a class="nav-link" href="#regions">
+          <span class="nav-icon">◎</span> Regiões
+        </a>
+
+        <a class="nav-link" href="#reports">
+          <span class="nav-icon">▤</span> Relatórios
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+
+        <div class="source-card">
+          <span class="source-icon">↗</span>
+          <div>
+            <strong>Dados públicos</strong>
+            <p>Informações de fontes oficiais.</p>
+          </div>
+        </div>
+
+        <div class="profile">
+          <div class="avatar">MS</div>
+          <div>
+            <strong>MenteScore</strong>
+            <small>Projeto acadêmico</small>
+          </div>
+          <span class="profile-more">···</span>
+        </div>
+
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+        <div class="breadcrumb">
+          Painel <span>/</span> <strong>Visão geral</strong>
+        </div>
+
+        <div class="topbar-right">
+          <span class="data-status">
+            <i></i> Dados oficiais integrados
+          </span>
+
+          <button class="icon-button" aria-label="Ajuda">?</button>
+        </div>
+      </header>
+
+      <section class="page-heading">
+        <div>
+          <div class="eyebrow">SAÚDE PÚBLICA · JUVENTUDE</div>
+
+          <h1>Visão geral</h1>
+
+          <p class="page-subtitle">
+            Uma leitura clara dos indicadores de bem-estar mental de jovens brasileiros.
+          </p>
+        </div>
+
+        <button class="date-filter" id="periodButton">
+          <span>▦</span> PeNSE 2024 <span class="chevron">⌄</span>
+        </button>
+      </section>
+
+      <div class="notice">
+        <span class="notice-symbol">i</span>
+
+        <p>
+          <strong>Dados oficiais integrados.</strong>
+          Os indicadores apresentados utilizam dados da Pesquisa
+          Nacional de Saúde do Escolar (PeNSE 2024), do IBGE.
+        </p>
+
+        <button class="notice-close" id="closeNotice" aria-label="Fechar aviso">×</button>
+      </div>
+
+      <section class="section-block" id="indicators">
+
+        <div class="section-heading">
+          <div>
+            <h2>Indicadores em destaque</h2>
+            <p>Visão resumida dos temas acompanhados pela plataforma.</p>
+          </div>
+
+          <button class="text-button" id="detailsButton">
+            Sobre os indicadores <span>↗</span>
+          </button>
+        </div>
+
+        <div class="metric-grid">
+
+          <article class="metric-card">
+            <div class="metric-top">
+              <span class="metric-icon mint">♡</span>
+              <span class="metric-label">SENTIMENTOS DE TRISTEZA</span>
+            </div>
+
+            <div class="metric-value" id="tristeza-percentual">—</div>
+
+            <p class="metric-description">
+              Relataram tristeza na maioria das vezes ou sempre
+            </p>
+
+            <div class="metric-foot">
+              <span class="neutral-dot"></span>
+              PeNSE 2024 · Brasil · 13 a 17 anos
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-top">
+              <span class="metric-icon lavender">♡</span>
+              <span class="metric-label">RELAÇÕES SOCIAIS</span>
+            </div>
+
+            <div class="metric-value" id="sem-amigos-percentual">—</div>
+
+            <p class="metric-description">
+              Escolares que não têm amigos próximos
+            </p>
+
+            <div class="metric-foot">
+              <span class="neutral-dot"></span>
+              PeNSE 2024 · Brasil · 13 a 17 anos
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-top">
+              <span class="metric-icon warm">〰</span>
+              <span class="metric-label">PREOCUPAÇÃO</span>
+            </div>
+
+            <div class="metric-value" id="preocupacao-percentual">—</div>
+
+            <p class="metric-description">
+              Muito preocupados com situações comuns do dia a dia
+            </p>
+
+            <div class="metric-foot">
+              <span class="neutral-dot"></span>
+              PeNSE 2024 · Brasil · 13 a 17 anos
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-top">
+              <span class="metric-icon blue">✧</span>
+              <span class="metric-label">SAÚDE MENTAL</span>
+            </div>
+
+            <div class="metric-value" id="autoavaliacao-percentual">—</div>
+
+            <p class="metric-description">
+              Autoavaliação negativa da saúde mental
+            </p>
+
+            <div class="metric-foot">
+              <span class="neutral-dot"></span>
+              PeNSE 2024 · Brasil · 13 a 17 anos
+            </div>
+          </article>
+
+        </div>
+
+        <div class="charts-grid" id="regions">
+
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div>
+                <h3>Panorama nacional</h3>
+                <p>Comparação dos indicadores · Brasil</p>
+              </div>
+
+              <span class="chart-tag">PeNSE 2024</span>
+            </div>
+
+            <div id="grafico-nacional" class="chart-content"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div>
+                <h3>Sentimentos de tristeza</h3>
+                <p>Comparação entre as Grandes Regiões</p>
+              </div>
+
+              <span class="chart-tag">13 a 17 anos</span>
+            </div>
+
+            <div id="grafico-regional" class="chart-content"></div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="content-grid" id="reports">
+
+        <article class="panel insight-panel">
+
+          <div class="panel-heading">
+            <div>
+              <h2>Sobre o projeto</h2>
+              <p>O propósito do MenteScore.</p>
+            </div>
+          </div>
+
+          <div class="insight-illustration">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="insight-core">M<span>·</span></div>
+            <span class="orbit-dot dot-one"></span>
+            <span class="orbit-dot dot-two"></span>
+            <span class="orbit-dot dot-three"></span>
+          </div>
+
+          <h3>Dados que ajudam a compreender.</h3>
+
+          <p>
+            Reunimos indicadores públicos em uma experiência visual simples,
+            com contexto, fonte e transparência metodológica.
+          </p>
+
+          <a href="#about" class="inline-link" id="methodButton">
+            Conheça a metodologia <span>→</span>
+          </a>
+
+        </article>
+      </section>
+
+      <section class="panel sources-panel" id="about">
+
+        <div class="panel-heading">
+          <div>
+            <h2>Fontes de informação</h2>
+            <p>Base utilizada na construção dos indicadores.</p>
+          </div>
+
+          <span class="source-count">01 fonte utilizada</span>
+        </div>
+
+        <div class="source-row">
+
+          <div class="ibge-mark">IBGE</div>
+
+          <div class="source-info">
+            <strong>Pesquisa Nacional de Saúde do Escolar — PeNSE 2024</strong>
+            <span>Instituto Brasileiro de Geografia e Estatística</span>
+          </div>
+
+          <span class="source-tag">Fonte principal</span>
+
+          <a
+            class="external-link"
+            href="https://www.ibge.gov.br/estatisticas/sociais/educacao/9134-pesquisa-nacional-de-saude-do-escolar.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir fonte IBGE"
+          >↗</a>
+
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© 2026 MenteScore · Projeto acadêmico FMU TECH</span>
+        <span>Informativo e estatístico · Não realiza diagnóstico</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
